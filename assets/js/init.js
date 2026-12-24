@@ -66,7 +66,7 @@ function handleLogin(e){
   const email = emailEl.value.trim();
   const pass = passEl.value;
 
-  if(!/^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(email){
+  if(!/^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(email)){
     showLoginError('يرجى إدخال بريد إلكتروني صحيح.'); return;
   }
   if(!pass || pass.length < 4){
