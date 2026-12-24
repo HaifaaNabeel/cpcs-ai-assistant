@@ -1,0 +1,825 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+<title>تسجيل الدخول | CPCS | نظام مناصرة 2 الموحد</title>
+<link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Sans+Arabic:wght@400;500;600;700&family=Tajawal:wght@400;500;700;800;900&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="assets/css/main.css" />
+</head>
+<body>
+
+<!-- ================= HIDDEN SVG SYMBOLS ================= -->
+<svg width="0" height="0" style="position:absolute" aria-hidden="true">
+  <defs>
+    <linearGradient id="rbBody" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#ffffff"/><stop offset="1" stop-color="#e4eaee"/></linearGradient>
+    <linearGradient id="rbVisor" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#101b2d"/><stop offset="1" stop-color="#04070d"/></linearGradient>
+    <linearGradient id="rbGreen" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#39a957"/><stop offset="1" stop-color="#167a34"/></linearGradient>
+    <filter id="rbGlow" x="-30%" y="-30%" width="160%" height="160%"><feGaussianBlur stdDeviation="3.2" result="b"/><feMerge><feMergeNode in="b"/><feMergeNode in="SourceGraphic"/></feMerge></filter>
+  </defs>
+  <symbol id="robot-fallback" viewBox="0 0 240 310">
+    <rect x="78" y="212" width="36" height="66" rx="16" fill="url(#rbBody)" stroke="#cfd8dd" stroke-width="2"/>
+    <rect x="128" y="212" width="36" height="66" rx="16" fill="url(#rbBody)" stroke="#cfd8dd" stroke-width="2"/>
+    <ellipse cx="96" cy="230" rx="12" ry="10" fill="url(#rbGreen)"/>
+    <ellipse cx="146" cy="230" rx="12" ry="10" fill="url(#rbGreen)"/>
+    <ellipse cx="96" cy="282" rx="26" ry="12" fill="#f8fafc" stroke="#cfd8dd" stroke-width="2"/>
+    <ellipse cx="146" cy="282" rx="26" ry="12" fill="#f8fafc" stroke="#cfd8dd" stroke-width="2"/>
+    <path d="M70 286 Q96 297 122 286" stroke="#1f8a3d" stroke-width="6" fill="none" stroke-linecap="round"/>
+    <path d="M120 286 Q146 297 172 286" stroke="#1f8a3d" stroke-width="6" fill="none" stroke-linecap="round"/>
+    <rect x="70" y="170" width="100" height="50" rx="22" fill="url(#rbBody)" stroke="#cfd8dd" stroke-width="2"/>
+    <rect x="74" y="176" width="92" height="13" rx="6.5" fill="#f1f5f7" stroke="#d7dfe4" stroke-width="1.2"/>
+    <path d="M82 182 l6 -4 l6 4 l-6 4 z M98 182 l6 -4 l6 4 l-6 4 z M114 182 l6 -4 l6 4 l-6 4 z M130 182 l6 -4 l6 4 l-6 4 z M146 182 l6 -4 l6 4 l-6 4 z" fill="none" stroke="#b9c4ca" stroke-width="1"/>
+    <rect x="74" y="108" width="92" height="76" rx="28" fill="url(#rbBody)" stroke="#cfd8dd" stroke-width="2"/>
+    <path d="M84 120 Q120 110 156 120" fill="none" stroke="#ffffff" stroke-width="4" stroke-linecap="round" opacity=".8"/>
+    <ellipse cx="56" cy="124" rx="17" ry="13" fill="url(#rbGreen)"/>
+    <ellipse cx="184" cy="124" rx="17" ry="13" fill="url(#rbGreen)"/>
+    <circle cx="120" cy="142" r="19" fill="#fff" stroke="#8a9aa3" stroke-width="2"/>
+    <path d="M103 147 C104 160 136 160 137 147" fill="none" stroke="#ef6c1a" stroke-width="3.2" stroke-linecap="round"/>
+    <path d="M106 139 Q110 128 120 130 Q130 128 134 139 Q131 144 126 141 Q123 145 120 141 Q117 145 114 141 Q109 144 106 139 Z" fill="#0f9d44"/>
+    <path d="M120 150 L120 140 M120 143 L114 138 M120 143 L126 138" stroke="#5a2d1b" stroke-width="2.4" stroke-linecap="round"/>
+    <text x="120" y="155.5" font-size="4.6" font-weight="800" text-anchor="middle" fill="#37474f" font-family="Arial">CPCS</text>
+    <rect x="108" y="98" width="24" height="16" rx="6" fill="#2f3b44"/>
+    <rect x="38" y="130" width="25" height="64" rx="12.5" fill="url(#rbBody)" stroke="#cfd8dd" stroke-width="2"/>
+    <circle cx="50" cy="198" r="11" fill="url(#rbBody)" stroke="#cfd8dd" stroke-width="2"/>
+    <rect x="44" y="206" width="5" height="12" rx="2.5" fill="#fff" stroke="#c2ccd2" stroke-width="1"/>
+    <rect x="51" y="207" width="5" height="12" rx="2.5" fill="#fff" stroke="#c2ccd2" stroke-width="1"/>
+    <rect x="58" y="205" width="5" height="11" rx="2.5" fill="#fff" stroke="#c2ccd2" stroke-width="1"/>
+    <g transform="rotate(-36 184 126)">
+      <rect x="172" y="72" width="25" height="58" rx="12.5" fill="url(#rbBody)" stroke="#cfd8dd" stroke-width="2"/>
+      <circle cx="184.5" cy="64" r="14" fill="url(#rbBody)" stroke="#cfd8dd" stroke-width="2"/>
+      <rect x="174" y="38" width="5" height="18" rx="2.5" fill="#fff" stroke="#b9c4ca" stroke-width="1.2"/>
+      <rect x="181" y="34" width="5" height="21" rx="2.5" fill="#fff" stroke="#b9c4ca" stroke-width="1.2"/>
+      <rect x="188" y="35" width="5" height="20" rx="2.5" fill="#fff" stroke="#b9c4ca" stroke-width="1.2"/>
+      <rect x="195" y="39" width="5" height="17" rx="2.5" fill="#fff" stroke="#b9c4ca" stroke-width="1.2"/>
+      <rect x="169" y="52" width="5" height="14" rx="2.5" fill="#fff" stroke="#b9c4ca" stroke-width="1.2" transform="rotate(-28 171 58)"/>
+      <path d="M176 46 h4 M183 42 h4 M190 43 h4 M197 47 h4" stroke="#56646d" stroke-width="2" stroke-linecap="round"/>
+    </g>
+    <rect x="42" y="54" width="17" height="36" rx="8.5" fill="url(#rbBody)" stroke="#cbd5db" stroke-width="2"/>
+    <rect x="181" y="54" width="17" height="36" rx="8.5" fill="url(#rbBody)" stroke="#cbd5db" stroke-width="2"/>
+    <rect x="47" y="62" width="3.5" height="20" rx="1.75" fill="#ef6c1a"/>
+    <rect x="189.5" y="62" width="3.5" height="20" rx="1.75" fill="#ef6c1a"/>
+    <rect x="49" y="30" width="4.5" height="26" rx="2.25" fill="#d7dfe4"/>
+    <rect x="186.5" y="30" width="4.5" height="26" rx="2.25" fill="#d7dfe4"/>
+    <circle cx="51" cy="29" r="3" fill="#fff" stroke="#cbd5db" stroke-width="1.2"/>
+    <circle cx="189" cy="29" r="3" fill="#fff" stroke="#cbd5db" stroke-width="1.2"/>
+    <rect x="56" y="24" width="128" height="98" rx="48" fill="url(#rbBody)" stroke="#cfd8dd" stroke-width="2"/>
+    <path d="M76 38 Q120 24 164 38" fill="none" stroke="#ffffff" stroke-width="4" stroke-linecap="round" opacity=".85"/>
+    <rect x="72" y="40" width="96" height="66" rx="31" fill="url(#rbVisor)" stroke="#334155" stroke-width="2"/>
+    <path d="M84 64 Q100 44 116 64" fill="none" stroke="#00e5ff" stroke-width="5.5" stroke-linecap="round" filter="url(#rbGlow)"/>
+    <path d="M124 64 Q140 44 156 64" fill="none" stroke="#00e5ff" stroke-width="5.5" stroke-linecap="round" filter="url(#rbGlow)"/>
+    <path d="M104 84 Q120 97 136 84" fill="none" stroke="#00e5ff" stroke-width="5" stroke-linecap="round" filter="url(#rbGlow)"/>
+    <ellipse cx="100" cy="88" rx="10" ry="4" fill="#00e5ff" opacity=".12"/>
+    <ellipse cx="140" cy="88" rx="10" ry="4" fill="#00e5ff" opacity=".12"/>
+  </symbol>
+  <symbol id="logo-fallback" viewBox="0 0 200 178">
+    <path d="M28 78 C28 158 172 158 172 78" fill="none" stroke="#ef6c1a" stroke-width="11" stroke-linecap="round"/>
+    <path d="M36 68 Q44 28 78 32 Q92 14 108 20 Q126 12 140 30 Q172 28 178 66 Q170 82 152 78 Q142 88 124 82 Q108 90 92 82 Q72 88 62 78 Q44 82 36 68 Z" fill="#0f9d44"/>
+    <ellipse cx="106" cy="66" rx="56" ry="32" fill="#ffffff"/>
+    <path d="M102 128 L99 98 M112 128 L115 98" stroke="#5a2d1b" stroke-width="7" stroke-linecap="round"/>
+    <path d="M99 99 Q84 88 68 76 M99 96 Q92 76 84 64 M100 92 Q104 72 100 56 M115 98 Q130 88 146 76 M115 95 Q122 76 130 64 M114 92 Q118 72 126 58" fill="none" stroke="#5a2d1b" stroke-width="3.4" stroke-linecap="round"/>
+    <text x="100" y="157" text-anchor="middle" font-size="25" font-weight="900" fill="#0f9d44" font-family="Arial, sans-serif">CPCS</text>
+    <text x="100" y="171" text-anchor="middle" font-size="8.5" font-weight="700" fill="#5a2d1b" font-family="Arial, sans-serif">Center for Peace and Climate Studies</text>
+  </symbol>
+</svg>
+
+<!-- ================= LOGIN VIEW ================= -->
+<div class="login-view" id="login-view">
+  <div class="login-brand">
+    <div class="login-brand-top">
+      <div class="login-logo-card">
+        <span class="brand-img-wrap"><img data-brand-img="logo" data-default="assets/images/logo.png" alt="CPCS"><svg class="brand-fallback"><use href="#logo-fallback"/></svg></span>
+      </div>
+      <div class="login-brand-title">
+        <h1>مركز دراسات السلام والمناخ</h1>
+        <span>CENTER FOR PEACE &amp; CLIMATE STUDIES</span>
+      </div>
+    </div>
+
+    <div class="login-hero">
+      <h2>نظام <em>مناصرة 2</em> الموحد<br>لتعزيز الصمود الرقمي للنساء</h2>
+      <p>منصة ذكية لرصد وتوثيق العنف الرقمي وخطاب الكراهية، مدعومة بمساعد محادثة يفهم العربية واللهجة اليمنية ويقدّم دعماً تقنياً ونفسياً وقانونياً أولياً بسرية تامة.</p>
+
+      <div class="robot-showcase">
+        <div class="robot-stage">
+          <span class="brand-img-wrap"><img data-brand-img="robot" data-default="assets/images/robot.png" alt="مساعد CPCS الذكي"><svg class="brand-fallback"><use href="#robot-fallback"/></svg></span>
+        </div>
+        <div class="login-feature-chips">
+          <span class="l-chip"><span class="ic" data-ic="shield"></span> خصوصية وحماية 100%</span>
+          <span class="l-chip"><span class="ic" data-ic="message"></span> عربي + لهجة يمنية</span>
+          <span class="l-chip"><span class="ic" data-ic="bot"></span> استجابة فورية وذكية</span>
+          <span class="l-chip"><span class="ic" data-ic="plug"></span> واتساب • فيسبوك • الويب</span>
+        </div>
+      </div>
+    </div>
+
+    <div class="login-brand-foot">
+      <span>مشروع مناصرة 2 (نوفمبر 2025 – يونيو 2026)</span>
+      <span>تعز • الجمهورية اليمنية</span>
+    </div>
+  </div>
+
+  <div class="login-form-side">
+    <div class="login-card" id="login-card">
+      <div class="login-mobile-brand">
+        <span class="brand-img-wrap" style="width:54px;height:54px;border-radius:12px;border:1px solid var(--border);padding:4px;background:#fff;"><img data-brand-img="logo" data-default="assets/images/logo.png" alt="CPCS"><svg class="brand-fallback"><use href="#logo-fallback"/></svg></span>
+        <div><strong style="font-size:15px;font-weight:900;color:var(--green-700);">CPCS</strong><span style="display:block;font-size:11px;color:var(--muted);">مركز دراسات السلام والمناخ</span></div>
+      </div>
+
+      <h3>تسجيل الدخول</h3>
+      <p class="sub">أدخلي بياناتك للوصول إلى لوحة إدارة نظام مناصرة 2.</p>
+
+      <div class="role-switch">
+        <button type="button" class="role-opt active" onclick="selectRole('مدير النظام', this)"><span class="ic" data-ic="shield"></span> مدير النظام</button>
+        <button type="button" class="role-opt" onclick="selectRole('مشرفة الدعم', this)"><span class="ic" data-ic="headset"></span> مشرفة الدعم</button>
+      </div>
+
+      <div class="login-error" id="login-error"><span class="ic" data-ic="alert"></span><span id="login-error-text">يرجى التحقق من البيانات المدخلة.</span></div>
+
+      <form onsubmit="handleLogin(event)" novalidate>
+        <div class="field">
+          <label>البريد الإلكتروني أو اسم المستخدم</label>
+          <div class="field-box">
+            <span class="ic" data-ic="user"></span>
+            <input type="email" id="login-email" value="admin@cpcs.ye" placeholder="name@cpcs.ye" autocomplete="username">
+          </div>
+        </div>
+        <div class="field">
+          <label>كلمة المرور</label>
+          <div class="field-box">
+            <span class="ic" data-ic="lock"></span>
+            <input type="password" id="login-pass" placeholder="أدخلي كلمة المرور" autocomplete="current-password">
+            <button type="button" class="pass-toggle" id="pass-toggle-btn" onclick="togglePass()" title="إظهار/إخفاء"><span class="ic" data-ic="eye"></span></button>
+          </div>
+        </div>
+
+        <div class="login-row">
+          <label class="checkbox"><input type="checkbox" checked> تذكرني على هذا الجهاز</label>
+          <button type="button" class="link-btn" onclick="forgotPass()">نسيت كلمة المرور؟</button>
+        </div>
+
+        <button type="submit" class="btn-login" id="login-submit-btn">
+          <span class="spinner"></span>
+          <span class="ic" data-ic="logout" style="transform:rotate(180deg);"></span>
+          <span>تسجيل الدخول إلى اللوحة</span>
+        </button>
+      </form>
+
+      <div class="login-divider">أو</div>
+
+      <button type="button" class="btn-demo" onclick="fillDemo()">
+        <span class="ic" data-ic="sparkles"></span>
+        دخول تجريبي سريع كمدير النظام
+      </button>
+
+      <div class="login-hint">
+        <strong>بيانات الدخول التجريبية:</strong> البريد <span class="mono">admin@cpcs.ye</span> • كلمة المرور <span class="mono">cpcs2025</span>
+      </div>
+
+      <div class="login-customize">
+        <span>هل تريد استخدام صور الشعار والروبوت المرفقة؟</span>
+        <button type="button" onclick="openImageModal()"><span class="ic" data-ic="upload"></span> تحميل الصور من جهازك</button>
+      </div>
+    </div>
+  </div>
+</div>
+
+<!-- ================= APP SHELL (main dashboard app) ================= -->
+<div id="app-shell" class="app-shell" style="display:none">
+  <aside class="sidebar" id="sidebar">
+    <div class="side-brand">
+      <div class="brand-logo-box">
+        <span class="brand-img-wrap"><img data-brand-img="logo" data-default="assets/images/logo.png" alt="CPCS"><svg class="brand-fallback"><use href="#logo-fallback"/></svg></span>
+      </div>
+      <div class="side-brand-text">
+        <strong>CPCS</strong>
+        <span>مركز دراسات السلام والمناخ</span>
+      </div>
+      <button class="collapse-btn" onclick="toggleSidebar()" title="طي/توسيع القائمة"><span class="ic" data-ic="chevronLeft"></span></button>
+    </div>
+
+    <div class="project-pill"><span class="dot"></span> مشروع مناصرة 2 • 2025–2026</div>
+
+    <nav class="nav">
+      <div class="nav-group-label">مساحة العمل</div>
+      <button class="nav-item active" data-view="home" onclick="navigate('home')"><span class="ic" data-ic="home"></span><span class="nav-label">الرئيسية</span></button>
+      <button class="nav-item" data-view="cases" onclick="navigate('cases')"><span class="ic" data-ic="folder"></span><span class="nav-label">البلاغات والحالات</span><span class="nav-badge" id="nav-cases-count">8</span></button>
+      <button class="nav-item" data-view="assistants" onclick="navigate('assistants')"><span class="ic" data-ic="bot"></span><span class="nav-label">إدارة المساعدين</span><span class="nav-badge soft" id="nav-asst-count">3</span></button>
+      <button class="nav-item" data-view="knowledge" onclick="navigate('knowledge')"><span class="ic" data-ic="book"></span><span class="nav-label">قاعدة المعرفة</span><span class="nav-badge soft" id="nav-kb-count">8</span></button>
+
+      <div class="nav-group-label">النظام</div>
+      <button class="nav-item" data-view="integrations" onclick="navigate('integrations')"><span class="ic" data-ic="plug"></span><span class="nav-label">الربط والتكامل</span><span class="side-pip" id="side-health"></span></button>
+      <button class="nav-item" data-view="settings" onclick="navigate('settings')"><span class="ic" data-ic="gear"></span><span class="nav-label">الإعدادات</span></button>
+    </nav>
+
+    <div class="side-bottom">
+      <button class="support-card" onclick="openBot()">
+        <span class="brand-img-wrap"><img data-brand-img="robot" data-default="assets/images/robot.png" alt="المساعد"><svg class="brand-fallback"><use href="#robot-fallback"/></svg></span>
+        <span class="support-text"><strong>المساعد الذكي</strong><span><i class="online-dot"></i> متصل • جاهز للرد</span></span>
+      </button>
+      <div class="side-user">
+        <div class="avatar-sm" id="side-user-avatar">س</div>
+        <div class="side-user-info"><strong id="side-user-name">أ. سمية الحكيمي</strong><span id="side-user-role">مدير النظام</span></div>
+        <button class="icon-ghost" onclick="askLogout()" title="تسجيل الخروج"><span class="ic" data-ic="logout"></span></button>
+      </div>
+    </div>
+  </aside>
+
+  <div class="main-area">
+    <header class="topbar">
+      <div class="top-left">
+        <button class="icon-btn mobile-menu-btn" onclick="toggleMobileSidebar()"><span class="ic" data-ic="menu"></span></button>
+        <div class="page-heading">
+          <h1 id="page-title">الرئيسية</h1>
+          <p id="page-sub">لوحة الرصد والمؤشرات — مشروع مناصرة 2</p>
+        </div>
+      </div>
+      <div class="top-right">
+        <button class="search-trigger" onclick="openCmdk()">
+          <span class="ic" data-ic="search"></span>
+          <span>بحث سريع أو أمر...</span>
+          <kbd>Ctrl K</kbd>
+        </button>
+        <div class="clock-pill"><span class="ic" data-ic="clock"></span><span id="live-clock">--:--</span></div>
+        <div class="health-pill" id="health-pill"><span class="pulse-dot"></span><span id="health-text">جميع الأنظمة تعمل</span></div>
+        <div class="relative notif-wrap">
+          <button class="icon-btn" onclick="toggleNotifs(event)" title="الإشعارات"><span class="ic" data-ic="bell"></span><span class="notif-count" id="notif-count">4</span></button>
+          <div class="notif-panel" id="notif-panel">
+            <div class="notif-head"><strong>الإشعارات</strong><button onclick="markAllNotifs()">تحديد الكل كمقروء</button></div>
+            <div id="notif-list"></div>
+          </div>
+        </div>
+        <div class="relative user-wrap">
+          <button class="avatar-btn" onclick="toggleUserMenu(event)" title="حسابي"><span id="top-avatar">س</span></button>
+          <div class="user-menu" id="user-menu">
+            <div style="padding:8px 10px 10px;">
+              <strong id="menu-user-name" style="display:block;font-size:12.5px;">أ. سمية الحكيمي</strong>
+              <span id="menu-user-role" style="font-size:11px;color:var(--muted);">مدير النظام</span>
+            </div>
+            <div class="menu-divider"></div>
+            <button class="menu-item" onclick="closeMenus();navigate('settings')"><span class="ic" data-ic="user"></span> الملف الشخصي والإعدادات</button>
+            <button class="menu-item" onclick="closeMenus();navigate('integrations')"><span class="ic" data-ic="plug"></span> الربط والتكامل</button>
+            <div class="menu-divider"></div>
+            <button class="menu-item danger" onclick="closeMenus();askLogout()"><span class="ic" data-ic="logout"></span> تسجيل الخروج</button>
+          </div>
+        </div>
+      </div>
+    </header>
+
+    <main class="page-content">
+      <!-- VIEW: HOME -->
+      <section id="view-home" class="view active">
+        <div class="home-hero">
+          <div>
+            <div class="eyebrow" id="greeting-date">—</div>
+            <h2 class="hero-greet">مرحباً، <span id="greet-name">أ. سمية الحكيمي</span> 👋</h2>
+            <p>هذه نظرة سريعة على نشاط منصة مناصرة 2 خلال <span id="range-label-top">آخر 7 أيام</span>.</p>
+          </div>
+          <div class="hero-actions">
+            <div class="segmented" id="range-switch">
+              <button data-range="today" onclick="setRange('today')">اليوم</button>
+              <button data-range="7d" class="active" onclick="setRange('7d')">7 أيام</button>
+              <button data-range="30d" onclick="setRange('30d')">30 يوماً</button>
+            </div>
+            <button class="btn btn-outline" onclick="exportCasesCsv()"><span class="ic" data-ic="download"></span> تصدير CSV</button>
+            <button class="btn btn-primary" onclick="openNewCaseModal()"><span class="ic" data-ic="plus"></span> تسجيل بلاغ</button>
+          </div>
+        </div>
+
+        <div class="kpi-grid">
+          <button class="kpi-card" onclick="navigate('cases')">
+            <div class="kpi-top">
+              <div class="kpi-icon green"><span class="ic" data-ic="folder"></span></div>
+              <svg class="spark" id="spark-cases" viewBox="0 0 100 32"></svg>
+            </div>
+            <div class="kpi-label">الحالات المرصودة</div>
+            <div class="kpi-value" id="kpi-cases-val">0</div>
+            <div class="kpi-trend up" id="kpi-cases-trend">▲ +18% هذا الأسبوع</div>
+          </button>
+          <button class="kpi-card" onclick="openBot()">
+            <div class="kpi-top">
+              <div class="kpi-icon blue"><span class="ic" data-ic="message"></span></div>
+              <svg class="spark" id="spark-chats" viewBox="0 0 100 32"></svg>
+            </div>
+            <div class="kpi-label">محادثات المساعد الذكي</div>
+            <div class="kpi-value" id="kpi-chats-val">0</div>
+            <div class="kpi-trend up" id="kpi-chats-trend">دقة اللهجة اليمنية 91%</div>
+          </button>
+          <button class="kpi-card" onclick="navigate('cases')">
+            <div class="kpi-top">
+              <div class="kpi-icon amber"><span class="ic" data-ic="lock"></span></div>
+              <svg class="spark" id="spark-anon" viewBox="0 0 100 32"></svg>
+            </div>
+            <div class="kpi-label">بلاغات مجهولة الهوية</div>
+            <div class="kpi-value" id="kpi-anon-val">0</div>
+            <div class="kpi-trend neutral" id="kpi-anon-trend">🔒 حماية خصوصية 100%</div>
+          </button>
+          <button class="kpi-card" onclick="navigate('integrations')">
+            <div class="kpi-top">
+              <div class="kpi-icon orange"><span class="ic" data-ic="plug"></span></div>
+              <svg class="spark" id="spark-channels" viewBox="0 0 100 32"></svg>
+            </div>
+            <div class="kpi-label">القنوات المتصلة</div>
+            <div class="kpi-value" id="kpi-channels-val">0</div>
+            <div class="kpi-trend neutral" id="kpi-channels-trend">واتساب • فيسبوك • الويب</div>
+          </button>
+        </div>
+
+        <div class="grid-charts">
+          <div class="panel">
+            <div class="panel-head">
+              <div><h3><span class="ic" data-ic="trendUp"></span> تطور الحالات المرصودة</h3><span class="panel-sub" id="chart-sub">—</span></div>
+              <div class="legend-inline"><i style="background:var(--green)"></i> حالات جديدة</div>
+            </div>
+            <div class="chart-wrap" id="area-chart-wrap">
+              <svg id="area-chart" viewBox="0 0 580 200"></svg>
+              <div class="chart-tooltip" id="chart-tooltip"></div>
+            </div>
+          </div>
+          <div class="panel">
+            <div class="panel-head">
+              <div><h3><span class="ic" data-ic="filter"></span> توزيع أنواع العنف الرقمي</h3><span class="panel-sub">مرّر للتفاصيل • اضغط للتصفية</span></div>
+            </div>
+            <div class="donut-layout" id="donut-layout"></div>
+          </div>
+        </div>
+
+        <div class="grid-3">
+          <div class="panel">
+            <div class="panel-head"><div><h3><span class="ic" data-ic="home"></span> التوزيع الجغرافي (تعز)</h3><span class="panel-sub">اضغط على مديرية للتصفية</span></div></div>
+            <div class="district-list" id="districts-list"></div>
+          </div>
+          <div class="panel">
+            <div class="panel-head">
+              <div><h3><span class="ic" data-ic="plug"></span> حالة القنوات</h3><span class="panel-sub">ربط مباشر مع منصات التواصل</span></div>
+              <button class="btn btn-ghost btn-sm" onclick="navigate('integrations')">إدارة</button>
+            </div>
+            <div class="mini-channels" id="home-channels"></div>
+          </div>
+          <div class="panel">
+            <div class="panel-head"><div><h3><span class="ic" data-ic="clock"></span> النشاط المباشر</h3><span class="panel-sub">آخر التحديثات على النظام</span></div></div>
+            <div class="activity-feed" id="activity-feed"></div>
+          </div>
+        </div>
+
+        <div class="grid-2">
+          <div class="panel">
+            <div class="panel-head">
+              <div><h3><span class="ic" data-ic="folder"></span> آخر البلاغات</h3><span class="panel-sub">اضغط على بلاغ لعرض التفاصيل والمتابعة</span></div>
+              <button class="btn btn-ghost btn-sm" onclick="navigate('cases')">عرض الكل</button>
+            </div>
+            <div class="table-wrap">
+              <table>
+                <thead><tr><th>المرجع</th><th>النوع</th><th>المديرية</th><th>القناة</th><th>الحالة</th><th>الوقت</th></tr></thead>
+                <tbody id="recent-cases-tbody"></tbody>
+              </table>
+            </div>
+          </div>
+          <div class="panel">
+            <div class="panel-head">
+              <div><h3><span class="ic" data-ic="message"></span> آخر المحادثات</h3><span class="panel-sub">واردة عبر المساعد الذكي والقنوات</span></div>
+              <span class="tag green">لحظي</span>
+            </div>
+            <div class="table-wrap">
+              <table>
+                <thead><tr><th>المرجع</th><th>الموضوع</th><th>القناة</th><th>الوقت</th><th>الإجراء</th></tr></thead>
+                <tbody id="recent-chats-tbody"></tbody>
+              </table>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- VIEW: CASES -->
+      <section id="view-cases" class="view">
+        <div class="page-toolbar">
+          <div class="toolbar-left">
+            <div class="search-input">
+              <span class="ic" data-ic="search"></span>
+              <input id="cases-search" placeholder="بحث برقم البلاغ، الوصف، المديرية..." oninput="onCasesSearch(this.value)">
+            </div>
+            <select class="filter-select" id="filter-status" onchange="setStatusFilter(this.value)">
+              <option value="all">كل الحالات</option>
+              <option value="new">جديد</option>
+              <option value="progress">قيد المعالجة</option>
+              <option value="referred">محال</option>
+              <option value="closed">مغلق</option>
+            </select>
+            <select class="filter-select" id="filter-type" onchange="setTypeFilter(this.value)">
+              <option value="all">كل الأنواع</option>
+              <option value="تشهير وتحريض">تشهير وتحريض</option>
+              <option value="تهديد وابتزاز">تهديد وابتزاز</option>
+              <option value="اختراق حسابات">اختراق حسابات</option>
+              <option value="تحرش رقمي">تحرش رقمي</option>
+              <option value="أخرى">أخرى</option>
+            </select>
+            <select class="filter-select" id="filter-district" onchange="setDistrictFilter(this.value)">
+              <option value="all">كل المديريات</option>
+              <option value="صالة">صالة</option>
+              <option value="المدينة">المدينة</option>
+              <option value="التربة">التربة</option>
+              <option value="المعافر">المعافر</option>
+              <option value="موزع">موزع</option>
+              <option value="أخرى">أخرى</option>
+            </select>
+            <button class="btn btn-ghost btn-sm" onclick="resetCasesFilters()">إعادة تعيين</button>
+          </div>
+          <div class="toolbar-right">
+            <button class="btn btn-outline" onclick="exportCasesCsv()"><span class="ic" data-ic="download"></span> تصدير CSV</button>
+            <button class="btn btn-primary" onclick="openNewCaseModal()"><span class="ic" data-ic="plus"></span> تسجيل بلاغ جديد</button>
+          </div>
+        </div>
+
+        <div class="panel">
+          <div class="panel-head">
+            <div><h3><span class="ic" data-ic="folder"></span> سجل البلاغات والحالات</h3><span class="panel-sub" id="cases-count-label">—</span></div>
+            <div style="display:flex;gap:6px;flex-wrap:wrap;" id="cases-quick-stats"></div>
+          </div>
+          <div class="table-wrap">
+            <table>
+              <thead>
+                <tr>
+                  <th>رقم البلاغ</th><th>النوع</th><th>المديرية</th><th>القناة</th><th>الهوية</th>
+                  <th>الخطورة</th><th>الحالة</th><th>الوقت</th><th></th>
+                </tr>
+              </thead>
+              <tbody id="cases-tbody"></tbody>
+            </table>
+          </div>
+        </div>
+      </section>
+
+      <!-- VIEW: ASSISTANTS -->
+      <section id="view-assistants" class="view">
+        <div class="panel" style="margin-bottom:18px;background:linear-gradient(115deg,#ecf8f0,#fff,#fff5ec);">
+          <div style="display:flex;justify-content:space-between;align-items:center;gap:14px;flex-wrap:wrap;">
+            <div>
+              <h3 style="font-size:16px;font-weight:900;margin-bottom:3px;">فريق المساعدين الافتراضيين</h3>
+              <p style="font-size:12px;color:var(--muted);">كل مساعد له شخصية وتخصص وقنوات تشغيل مستقلة، ويمكن اختباره مباشرة من بطاقته.</p>
+            </div>
+            <div style="display:flex;gap:8px;flex-wrap:wrap;">
+              <span class="stat-chip"><span class="ic" data-ic="bot"></span> 3 مساعدين</span>
+              <span class="stat-chip"><span class="ic" data-ic="message"></span> 554 محادثة</span>
+              <span class="stat-chip"><span class="ic" data-ic="sparkles"></span> رضا 94%</span>
+            </div>
+          </div>
+        </div>
+        <div class="assistants-grid" id="assistants-grid"></div>
+      </section>
+
+      <!-- VIEW: KNOWLEDGE -->
+      <section id="view-knowledge" class="view">
+        <div class="knowledge-layout">
+          <div class="panel">
+            <div class="panel-head">
+              <div><h3><span class="ic" data-ic="book"></span> مكتبة الإرشادات</h3><span class="panel-sub" id="kb-count-label">—</span></div>
+              <div class="head-actions">
+                <div class="search-input small">
+                  <span class="ic" data-ic="search"></span>
+                  <input id="kb-search" placeholder="بحث..." oninput="onKbSearch(this.value)">
+                </div>
+                <select class="filter-select" id="kb-cat-filter" onchange="onKbCatFilter(this.value)">
+                  <option value="all">كل التصنيفات</option>
+                  <option value="تشهير وتحريض">تشهير وتحريض</option>
+                  <option value="تهديد وابتزاز">تهديد وابتزاز</option>
+                  <option value="اختراق حسابات">اختراق حسابات</option>
+                  <option value="تحرش رقمي">تحرش رقمي</option>
+                  <option value="إرشاد قانوني">إرشاد قانوني</option>
+                  <option value="دعم نفسي">دعم نفسي</option>
+                  <option value="سلامة رقمية">سلامة رقمية</option>
+                  <option value="عن المنظمة">عن المنظمة</option>
+                  <option value="استفسار عام">استفسار عام</option>
+                </select>
+                <button class="btn btn-outline btn-sm" onclick="exportKbCsv()"><span class="ic" data-ic="download"></span> CSV</button>
+                <button class="btn btn-primary btn-sm" onclick="openKbModal()"><span class="ic" data-ic="plus"></span> إرشاد</button>
+              </div>
+            </div>
+            <div class="table-wrap">
+              <table>
+                <thead><tr><th>المعرف</th><th>التصنيف</th><th>الكلمات المفتاحية</th><th>الإرشاد</th><th>الاستخدام</th><th>الحالة</th><th></th></tr></thead>
+                <tbody id="kb-tbody"></tbody>
+              </table>
+            </div>
+          </div>
+
+          <div class="panel tester-panel">
+            <div class="panel-head">
+              <div><h3><span class="ic" data-ic="sparkles"></span> مختبر المطابقة الذكي</h3><span class="panel-sub">جرّبي سؤالاً لمعاينة رد المساعد فوراً</span></div>
+              <span class="tag green">مباشر</span>
+            </div>
+            <div class="tester-input-row">
+              <input id="kb-test-input" placeholder="مثال: شخص يهددني بصور ويبتزني..." oninput="runKbTestDebounced()">
+              <button class="btn btn-primary btn-sm" onclick="runKbTest()">تحليل</button>
+            </div>
+            <div class="tester-samples" id="kb-test-samples"></div>
+            <div class="tester-result" id="kb-test-result">اكتبي سؤالاً بالعربية أو اللهجة اليمنية لرؤية المطابقة من قاعدة المعرفة.</div>
+          </div>
+        </div>
+      </section>
+
+      <!-- VIEW: INTEGRATIONS -->
+      <section id="view-integrations" class="view">
+        <div class="tabs-bar">
+          <button class="tab-btn active" data-tab="channels" onclick="switchIntegrationTab('channels')"><span class="ic" data-ic="plug"></span> قنوات التواصل</button>
+          <button class="tab-btn" data-tab="ai" onclick="switchIntegrationTab('ai')"><span class="ic" data-ic="bot"></span> مزودو الذكاء الاصطناعي</button>
+          <button class="tab-btn" data-tab="api" onclick="switchIntegrationTab('api')"><span class="ic" data-ic="lock"></span> مفاتيح API والويب هوك</button>
+          <button class="tab-btn" data-tab="logs" onclick="switchIntegrationTab('logs')"><span class="ic" data-ic="clock"></span> سجل الربط <span class="count" id="logs-tab-count">0</span></button>
+        </div>
+
+        <div id="int-panel-channels" class="int-panel active">
+          <div class="channels-grid" id="channels-cards"></div>
+        </div>
+
+        <div id="int-panel-ai" class="int-panel">
+          <div class="ai-grid">
+            <div class="panel">
+              <div class="panel-head">
+                <div><h3><span class="ic" data-ic="bot"></span> محرك الذكاء الاصطناعي (LLM)</h3><span class="panel-sub">المحرك الذي يفهم استفسارات النساء ويولّد الإرشاد الأولي</span></div>
+                <span class="tag green" id="ai-status-tag">نشط</span>
+              </div>
+              <div class="form-grid-2">
+                <div class="modal-field">
+                  <label>المزود</label>
+                  <select id="ai-provider" onchange="onAiProviderChange(this.value)">
+                    <option value="hybrid">نموذج هجين (عربي/يمني محلي + سحابي)</option>
+                    <option value="openai">OpenAI GPT-4o</option>
+                    <option value="local">Local Llama (لخصوصية البيانات)</option>
+                  </select>
+                </div>
+                <div class="modal-field">
+                  <label>النموذج (Model)</label>
+                  <input id="ai-model" dir="ltr" onchange="onAiModelChange(this.value)">
+                </div>
+              </div>
+              <div class="modal-field">
+                <label>API Key</label>
+                <input id="ai-key" type="password" dir="ltr" value="sk-proj-cpcs-demo-key-2025" onchange="saveAiField('apiKey', this.value)">
+              </div>
+              <div class="modal-field">
+                <label>درجة الإبداع (Temperature)</label>
+                <div class="temp-row">
+                  <input type="range" id="ai-temp" min="0" max="1" step="0.1" value="0.4" oninput="onAiTemp(this.value)">
+                  <span class="temp-val" id="ai-temp-val">0.4</span>
+                </div>
+              </div>
+              <div class="ai-actions">
+                <span class="switch-label">اللهجة اليمنية
+                  <label class="switch"><input type="checkbox" id="ai-dialect" onchange="toggleAiOption('dialect', this.checked)"><span class="slider"></span></label>
+                </span>
+                <button class="btn btn-primary btn-sm" id="ai-test-btn" onclick="testAiModel()"><span class="ic" data-ic="sparkles"></span> اختبار النموذج</button>
+              </div>
+              <div class="console" id="ai-console"><div class="line cmd">جاهز للاختبار — اضغطي «اختبار النموذج» لمعاينة استجابة المساعد.</div></div>
+            </div>
+
+            <div style="display:flex;flex-direction:column;gap:16px;">
+              <div class="panel">
+                <div class="panel-head">
+                  <div><h3><span class="ic" data-ic="message"></span> محرك اللهجة اليمنية</h3><span class="panel-sub">تحسين فهم المصطلحات المحلية داخل المحادثات</span></div>
+                  <span class="tag green">مفعل</span>
+                </div>
+                <div class="modal-field">
+                  <label>اللهجات المدعومة (اضغطي للتفعيل/الإيقاف)</label>
+                  <div class="dialect-chips" id="dialect-chips"></div>
+                </div>
+                <div class="modal-field" style="margin-bottom:0;">
+                  <label>مستوى الدقة الحالي</label>
+                  <div class="district-bar"><div class="district-fill" style="width:91%"></div></div>
+                  <span style="font-size:11px;color:var(--muted);font-weight:700;">91% دقة فهم اللهجة اليمنية</span>
+                </div>
+              </div>
+
+              <div class="panel">
+                <div class="panel-head"><div><h3><span class="ic" data-ic="shield"></span> الفلترة والأمان</h3><span class="panel-sub">حماية خصوصية المستخدمات وسلامة الإرشاد</span></div></div>
+                <div class="settings-row">
+                  <div><strong>فلترة المحتوى الصريح</strong><span>منع إظهار تفاصيل صادمة أو غير مناسبة في الردود</span></div>
+                  <label class="switch"><input type="checkbox" id="ai-filter" onchange="toggleAiOption('strictFilter', this.checked)"><span class="slider"></span></label>
+                </div>
+                <div class="settings-row">
+                  <div><strong>إخفاء البيانات الشخصية تلقائياً</strong><span>استبدال الأسماء والأرقام في النصوص المجهولة</span></div>
+                  <label class="switch"><input type="checkbox" id="ai-pii" onchange="toggleAiOption('piiMask', this.checked)"><span class="slider"></span></label>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <div id="int-panel-api" class="int-panel">
+          <div class="panel api-section">
+            <div class="panel-head">
+              <div><h3><span class="ic" data-ic="lock"></span> توليد مفتاح API جديد</h3><span class="panel-sub">للاستخدام في الربط مع خدمات المنصة والخريطة التفاعلية</span></div>
+              <button class="btn btn-primary btn-sm" onclick="generateApiKey()"><span class="ic" data-ic="plus"></span> توليد مفتاح</button>
+            </div>
+            <div class="inp-row">
+              <input id="new-api-key" readonly dir="ltr" placeholder="اضغطي على توليد مفتاح...">
+              <button class="copy-btn" onclick="copyInput('new-api-key')" title="نسخ"><span class="ic" data-ic="copy"></span></button>
+            </div>
+          </div>
+
+          <div class="panel api-section">
+            <div class="panel-head"><div><h3>مفاتيح API النشطة</h3><span class="panel-sub" id="api-keys-count">—</span></div></div>
+            <div class="table-wrap">
+              <table class="key-table">
+                <thead><tr><th>الاسم</th><th>المفتاح</th><th>تاريخ الإنشاء</th><th>الحالة</th><th></th></tr></thead>
+                <tbody id="api-keys-tbody"></tbody>
+              </table>
+            </div>
+          </div>
+
+          <div class="panel api-section">
+            <div class="panel-head"><div><h3>أحداث الويب هوك (Webhook Events)</h3><span class="panel-sub">الأحداث التي سيتم إرسالها إلى نقطة الاستقبال</span></div></div>
+            <div class="events-grid" id="webhook-events-grid"></div>
+            <div class="modal-field" style="margin-bottom:0;">
+              <label>Webhook Endpoint URL</label>
+              <div class="inp-row">
+                <input id="webhook-url" readonly dir="ltr" value="https://api.cpcs-yemen.org/v1/webhook/events">
+                <button class="copy-btn" onclick="copyInput('webhook-url')" title="نسخ"><span class="ic" data-ic="copy"></span></button>
+              </div>
+            </div>
+            <div style="margin-top:14px;display:flex;justify-content:flex-end;">
+              <button class="btn btn-outline btn-sm" onclick="sendTestWebhook()"><span class="ic" data-ic="send"></span> إرسال حدث تجريبي</button>
+            </div>
+          </div>
+        </div>
+
+        <div id="int-panel-logs" class="int-panel">
+          <div class="panel">
+            <div class="panel-head">
+              <div><h3><span class="ic" data-ic="clock"></span> سجل عمليات الربط والاختبار</h3><span class="panel-sub">آخر 50 عملية</span></div>
+              <div style="display:flex;gap:8px;align-items:center;flex-wrap:wrap;">
+                <div class="logs-filter" id="logs-filter"></div>
+                <button class="btn btn-danger btn-sm" onclick="clearLogs()"><span class="ic" data-ic="trash"></span> مسح السجل</button>
+              </div>
+            </div>
+            <div class="log-list" id="logs-list"></div>
+          </div>
+        </div>
+      </section>
+
+      <!-- VIEW: SETTINGS -->
+      <section id="view-settings" class="view">
+        <div class="settings-grid">
+          <div class="panel">
+            <div class="panel-head"><div><h3><span class="ic" data-ic="upload"></span> الهوية البصرية للمنصة</h3><span class="panel-sub">شعار CPCS وصورة المساعد الرسمية</span></div></div>
+            <div class="upload-grid">
+              <div class="upload-box">
+                <div class="upload-preview"><span class="brand-img-wrap"><img data-brand-img="logo" data-default="assets/images/logo.png" alt="شعار CPCS"><svg class="brand-fallback"><use href="#logo-fallback"/></svg></span></div>
+                <strong>شعار المنظمة</strong>
+                <span id="img-status-logo">—</span>
+                <div class="upload-actions">
+                  <button class="btn btn-outline btn-sm" onclick="document.getElementById('file-logo').click()"><span class="ic" data-ic="upload"></span> تغيير</button>
+                  <button class="btn btn-ghost btn-sm" onclick="resetBrandImage('logo')">افتراضي</button>
+                </div>
+              </div>
+              <div class="upload-box">
+                <div class="upload-preview"><span class="brand-img-wrap"><img data-brand-img="robot" data-default="assets/images/robot.png" alt="صورة المساعد"><svg class="brand-fallback"><use href="#robot-fallback"/></svg></span></div>
+                <strong>صورة المساعد الذكي</strong>
+                <span id="img-status-robot">—</span>
+                <div class="upload-actions">
+                  <button class="btn btn-outline btn-sm" onclick="document.getElementById('file-robot').click()"><span class="ic" data-ic="upload"></span> تغيير</button>
+                  <button class="btn btn-ghost btn-sm" onclick="resetBrandImage('robot')">افتراضي</button>
+                </div>
+              </div>
+            </div>
+            <div class="img-note">
+              <strong>ملاحظة:</strong> يمكنكِ أيضاً وضع الملفين <span class="mono">logo.png</span> و <span class="mono">robot.png</span> بجانب ملف النظام مباشرة، وسيتم استخدامهما تلقائياً في صفحة الدخول وزر المساعد ونافذة المحادثة وكل الواجهات.
+            </div>
+          </div>
+
+          <div class="panel">
+            <div class="panel-head"><div><h3><span class="ic" data-ic="user"></span> الملف الشخصي</h3><span class="panel-sub">بيانات حساب الإدارة</span></div></div>
+            <div class="modal-field"><label>الاسم الكامل</label><input id="profile-name"></div>
+            <div class="modal-field"><label>البريد الإلكتروني</label><input id="profile-email" dir="ltr"></div>
+            <div class="modal-field"><label>الدور</label>
+              <select id="profile-role">
+                <option>مدير النظام</option>
+                <option>مشرفة الدعم</option>
+              </select>
+            </div>
+            <div style="display:flex;justify-content:flex-end;">
+              <button class="btn btn-primary btn-sm" onclick="saveProfile()"><span class="ic" data-ic="check"></span> حفظ التغييرات</button>
+            </div>
+          </div>
+
+          <div class="panel">
+            <div class="panel-head"><div><h3><span class="ic" data-ic="shield"></span> الخصوصية وسياسة البيانات</h3><span class="panel-sub">إعدادات حماية المستخدمات</span></div></div>
+            <div class="settings-row">
+              <div><strong>الوضع المجهول افتراضياً</strong><span>بدء المحادثات دون طلب هوية المستخدمة</span></div>
+              <label class="switch"><input type="checkbox" id="set-anon" onchange="toggleSetting('anonDefault', this.checked, 'الوضع المجهول افتراضياً')"><span class="slider"></span></label>
+            </div>
+            <div class="settings-row">
+              <div><strong>مدة الاحتفاظ بالبيانات</strong><span>حذف تلقائي للسجلات بعد المدة المحددة</span></div>
+              <select class="filter-select" id="set-retention" onchange="setRetention(this.value)">
+                <option value="30">30 يوماً</option>
+                <option value="90">90 يوماً</option>
+                <option value="180">6 أشهر</option>
+                <option value="365">سنة</option>
+              </select>
+            </div>
+            <div class="settings-row">
+              <div><strong>تشفير البيانات الحساسة</strong><span>AES-256 أثناء التخزين • TLS 1.3 أثناء النقل</span></div>
+              <span class="tag green">مفعل</span>
+            </div>
+          </div>
+
+          <div class="panel">
+            <div class="panel-head"><div><h3><span class="ic" data-ic="bell"></span> الإشعارات والتنبيهات</h3><span class="panel-sub">طرق تنبيه فريق الإدارة</span></div></div>
+            <div class="settings-row">
+              <div><strong>تنبيهات صوتية داخلية</strong><span>صوت خفيف عند وصول بلاغ أو محادثة</span></div>
+              <label class="switch"><input type="checkbox" id="set-sound" onchange="toggleSetting('sound', this.checked, 'التنبيهات الصوتية')"><span class="slider"></span></label>
+            </div>
+            <div class="settings-row">
+              <div><strong>إشعارات المتصفح</strong><span>تنبيه خارج التبويب عند وجود حالة عاجلة</span></div>
+              <label class="switch"><input type="checkbox" id="set-desktop" onchange="toggleSetting('desktopNotif', this.checked, 'إشعارات المتصفح')"><span class="slider"></span></label>
+            </div>
+            <div class="settings-row">
+              <div><strong>رد آلي فوري</strong><span>تفعيل رد المساعد الذكي على مدار الساعة</span></div>
+              <label class="switch"><input type="checkbox" id="set-autoreply" onchange="toggleSetting('autoReply', this.checked, 'الرد الآلي الفوري')"><span class="slider"></span></label>
+            </div>
+          </div>
+        </div>
+      </section>
+    </main>
+  </div>
+
+  <!-- CASE DRAWER -->
+  <div class="drawer-backdrop" id="drawer-backdrop" onclick="closeCaseDrawer()"></div>
+  <aside class="case-drawer" id="case-drawer"></aside>
+</div>
+
+<!-- ================= FAB + CHAT ================= -->
+<button class="bot-fab" id="bot-fab" onclick="toggleBot()" aria-label="تحدث مع المساعد الذكي">
+  <span class="brand-img-wrap"><img data-brand-img="robot" data-default="assets/images/robot.png" alt="مساعد CPCS"><svg class="brand-fallback"><use href="#robot-fallback"/></svg></span>
+  <span class="fab-badge" id="fab-badge">1</span>
+  <span class="fab-online"></span>
+</button>
+<div class="fab-tooltip">تحدث مع المساعد الذكي — مناصرة 2</div>
+
+<div class="bot-widget" id="bot-widget">
+  <div class="bw-head">
+    <div class="bw-head-left">
+      <span class="bw-avatar brand-img-wrap"><img data-brand-img="robot" data-default="assets/images/robot.png" alt="مساعد CPCS"><svg class="brand-fallback"><use href="#robot-fallback"/></svg></span>
+      <div>
+        <strong>مساعد CPCS الرقمي</strong>
+        <span><i class="online-dot"></i> متصل الآن • استشارة آمنة</span>
+      </div>
+    </div>
+    <div class="bw-head-actions">
+      <button class="bw-icon-btn" onclick="clearChatAsk()" title="محادثة جديدة"><span class="ic" data-ic="refresh"></span></button>
+      <button class="bw-icon-btn" onclick="closeBot()" title="إغلاق"><span class="ic" data-ic="x"></span></button>
+    </div>
+  </div>
+  <div class="bw-messages" id="chat-messages"></div>
+  <div class="bw-privacy">
+    <span><span class="ic" data-ic="shield"></span> وضع التصفح المجهول (إخفاء الهوية)</span>
+    <label class="switch"><input type="checkbox" id="anon-toggle" onchange="toggleAnon(this.checked)"><span class="slider"></span></label>
+  </div>
+  <div class="bw-chips">
+    <button class="chip" onclick="sendQuick('أتعرض للسب والتشهير في فيسبوك')">أتعرض للسب والتشهير</button>
+    <button class="chip" onclick="sendQuick('شخص يهددني بصور ويبتزني، وش أسوي؟')">تهديد وابتزاز</button>
+    <button class="chip report" onclick="startReportFlow()">تسجيل بلاغ مجهول</button>
+    <button class="chip" onclick="sendQuick('أبغى استشارة قانونية وإبلاغ')">استشارة قانونية</button>
+    <button class="chip" onclick="sendQuick('حاسّة بخوف وضغط نفسي كبير')">دعم نفسي</button>
+    <button class="chip" onclick="sendQuick('كيف أحمي حسابي من الاختراق؟')">السلامة الرقمية</button>
+    <button class="chip" onclick="sendQuick('من أنتم وما هو مشروع مناصرة 2؟')">عن CPCS</button>
+  </div>
+  <div class="bw-input">
+    <input id="chat-input" placeholder="اكتبي استفسارك بالعربية أو اللهجة اليمنية..." onkeydown="if(event.key==='Enter'){sendMessage();}">
+    <button class="bw-send" onclick="sendMessage()" title="إرسال"><span class="ic" data-ic="send"></span></button>
+  </div>
+</div>
+
+<!-- ================= MODALS ================= -->
+<div class="modal-backdrop" id="modal-backdrop">
+  <div class="modal" id="modal-box" role="dialog" aria-modal="true">
+    <div class="modal-head"><h3 id="modal-title"></h3><button class="modal-x" onclick="closeModal()"><span class="ic" data-ic="x"></span></button></div>
+    <div class="modal-body" id="modal-body"></div>
+    <div class="modal-foot" id="modal-foot"></div>
+  </div>
+</div>
+
+<!-- ================= CMDK ================= -->
+<div class="cmdk-backdrop" id="cmdk-backdrop" onclick="if(event.target===this)closeCmdk()">
+  <div class="cmdk-box">
+    <div class="cmdk-input-row">
+      <span class="ic" data-ic="search"></span>
+      <input id="cmdk-input" placeholder="ابحثي عن صفحة أو إجراء..." oninput="onCmdkInput(this.value)">
+      <kbd>Esc</kbd>
+    </div>
+    <div class="cmdk-list" id="cmdk-list"></div>
+  </div>
+</div>
+
+<!-- hidden file inputs -->
+<input type="file" id="file-logo" accept="image/*" hidden onchange="handleImageFile('logo', this)">
+<input type="file" id="file-robot" accept="image/*" hidden onchange="handleImageFile('robot', this)">
+
+<div class="toast-container" id="toast-container"></div>
+
+<script src="assets/js/icons.js"></script>
+<script src="assets/js/utils.js"></script>
+<script src="assets/js/app.js"></script>
+<script src="assets/js/pages.js"></script>
+<script src="assets/js/chat.js"></script>
+<script src="assets/js/init.js"></script>
+
+</body>
+</html>
