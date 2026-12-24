@@ -17,6 +17,8 @@ function navigate(view){
   $('#page-title').textContent = PAGE_META[view][0];
   $('#page-sub').textContent = PAGE_META[view][1];
   $('#sidebar').classList.remove('mobile-open');
+  const overlay = $('#sidebar-overlay');
+  if(overlay) overlay.classList.remove('open');
   renderView(view);
   window.scrollTo({top:0, behavior:'smooth'});
 }
@@ -35,7 +37,13 @@ function toggleSidebar(){
   shell.classList.toggle('collapsed');
 }
 function toggleMobileSidebar(){
-  $('#sidebar').classList.toggle('mobile-open');
+  const sidebar = $('#sidebar');
+  const overlay = $('#sidebar-overlay');
+  const isOpen = sidebar.classList.toggle('mobile-open');
+  if(overlay){
+    if(isOpen) overlay.classList.add('open');
+    else overlay.classList.remove('open');
+  }
 }
 function closeMenus(){
   $('#notif-panel').classList.remove('open');

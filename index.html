@@ -217,12 +217,13 @@
         <span class="support-text"><strong>المساعد الذكي</strong><span><i class="online-dot"></i> متصل • جاهز للرد</span></span>
       </button>
       <div class="side-user">
-        <div class="avatar-sm" id="side-user-avatar">س</div>
-        <div class="side-user-info"><strong id="side-user-name">أ. سمية الحكيمي</strong><span id="side-user-role">مدير النظام</span></div>
+        <div class="avatar-sm" id="side-user-avatar">أ</div>
+        <div class="side-user-info"><strong id="side-user-name">أ. أحلام عبدالله</strong><span id="side-user-role">مدير النظام</span></div>
         <button class="icon-ghost" onclick="askLogout()" title="تسجيل الخروج"><span class="ic" data-ic="logout"></span></button>
       </div>
     </div>
   </aside>
+  <div class="sidebar-overlay" id="sidebar-overlay" onclick="toggleMobileSidebar()"></div>
 
   <div class="main-area">
     <header class="topbar">
@@ -249,10 +250,10 @@
           </div>
         </div>
         <div class="relative user-wrap">
-          <button class="avatar-btn" onclick="toggleUserMenu(event)" title="حسابي"><span id="top-avatar">س</span></button>
+          <button class="avatar-btn" onclick="toggleUserMenu(event)" title="حسابي"><span id="top-avatar">أ</span></button>
           <div class="user-menu" id="user-menu">
             <div style="padding:8px 10px 10px;">
-              <strong id="menu-user-name" style="display:block;font-size:12.5px;">أ. سمية الحكيمي</strong>
+              <strong id="menu-user-name" style="display:block;font-size:12.5px;">أ. أحلام عبدالله</strong>
               <span id="menu-user-role" style="font-size:11px;color:var(--muted);">مدير النظام</span>
             </div>
             <div class="menu-divider"></div>
@@ -271,7 +272,7 @@
         <div class="home-hero">
           <div>
             <div class="eyebrow" id="greeting-date">—</div>
-            <h2 class="hero-greet">مرحباً، <span id="greet-name">أ. سمية الحكيمي</span> 👋</h2>
+            <h2 class="hero-greet">مرحباً، <span id="greet-name">أ. أحلام عبدالله</span> 👋</h2>
             <p>هذه نظرة سريعة على نشاط منصة مناصرة 2 خلال <span id="range-label-top">آخر 7 أيام</span>.</p>
           </div>
           <div class="hero-actions">

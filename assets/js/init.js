@@ -21,8 +21,8 @@ function updateUserUI(){
 
 /* LOGIN */
 const ROLE_PROFILES = {
-  'مدير النظام': { name:'أ. سمية الحكيمي', email:'admin@cpcs.ye' },
-  'مشرفة الدعم': { name:'أ. أمل الشرعبي', email:'support@cpcs.ye' }
+  'مدير النظام': { name:'أ. أحلام عبدالله', email:'admin@cpcs.ye' },
+  'مشرفة الدعم': { name:'أ. محمد عبدالرحمن', email:'support@cpcs.ye' }
 };
 function selectRole(role, btn){
   selectedRole = role;
@@ -115,7 +115,7 @@ function fillDemo(){
   btn.classList.add('loading');
   btn.disabled = true;
 
-  state.user = { name:'أ. سمية الحكيمي', role:'مدير النظام', email:'admin@cpcs.ye' };
+  state.user = { name:'أ. أحلام عبدالله', role:'مدير النظام', email:'admin@cpcs.ye' };
   try{ persist(); }catch(e){ console.warn('persist failed', e); }
 
   setTimeout(()=>{
